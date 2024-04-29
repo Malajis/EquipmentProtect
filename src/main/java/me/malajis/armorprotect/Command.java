@@ -1,4 +1,4 @@
-package me.malajis.blunderprevent;
+package me.malajis.armorprotect;
 
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;

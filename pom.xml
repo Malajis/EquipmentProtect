@@ -4,12 +4,12 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>me.malajis.blunderprevent.Main</groupId>
-  <artifactId>BlunderPrevent</artifactId>
+  <groupId>me.malajis.armorprotect.Main</groupId>
+  <artifactId>ArmorProtect</artifactId>
   <version>1.4</version>
   <packaging>jar</packaging>
 
-  <name>BlunderPrevent</name>
+  <name>ArmorProtect</name>
 
   <properties>
     <java.version>1.8</java.version>

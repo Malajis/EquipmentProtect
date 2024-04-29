@@ -1,4 +1,4 @@
-package me.malajis.blunderprevent;
+package me.malajis.armorprotect;
 
 import org.bukkit.Bukkit;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -12,7 +12,7 @@ public final class Main extends JavaPlugin {
         String reset = "\u001B[0m";
         String yellow = "\u001B[33m";
         //启动文本
-        System.out.println(yellow+"BlunderPrevent 已经成功加载至服务器"+reset);
+        System.out.println(yellow+"ArmorProtect 已经成功加载至服务器"+reset);
         //注册监听事件类
         Bukkit.getPluginManager().registerEvents(new DropListener(),this);
         Bukkit.getPluginManager().registerEvents(new BreakListener(),this);
@@ -28,6 +28,6 @@ public final class Main extends JavaPlugin {
         String reset = "\u001B[0m";
         String yellow = "\u001B[33m";
         //关闭文本
-        System.out.println(yellow+"BlunderPrevent 已经成功从服务器中卸载"+reset);
+        System.out.println(yellow+"ArmorProtect 已经成功从服务器中卸载"+reset);
     }
 }

@@ -1,4 +1,4 @@
-package me.malajis.blunderprevent;
+package me.malajis.armorprotect;
 
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;

@@ -2,7 +2,7 @@
 Durability: 0.05
 Message:
   #重载时的输出
-  reload: "&aBlunderPrevent 重载完成"
+  reload: "&aArmorProtect 重载完成"
   #装备耐久值比例小于设置数值时触发的提示
   breaktip: "&c服务器为您的工具或装备抵挡了一次致命损伤，请及时修复！"
   #当穿上带有绑定诅咒护甲，系统自动删除属性时触发的提示

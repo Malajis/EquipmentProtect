@@ -1,9 +1,9 @@
-name: BlunderPrevent
+name: ArmorProtect
 version: '${project.version}'
-main: me.malajis.blunderprevent.Main
+main: me.malajis.armorprotect.Main
 api-version: '1.13'
 author: Malajis
 commands:
   bpreload:
-    description: "BlunderPrevent重载命令"
-    permission: blunderprevent.bpreload
+    description: "ArmorProtect重载命令"
+    permission: armorprotect.bpreload
