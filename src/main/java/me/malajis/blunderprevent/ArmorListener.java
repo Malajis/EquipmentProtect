@@ -16,7 +16,7 @@ public class ArmorListener implements Listener {
     @EventHandler
     public void onArmorByInventory(InventoryClickEvent event){
         ClickType clickType = event.getClick();
-        //护甲交互触发
+        //背包交互触发
         if(clickType.isLeftClick()){
             ItemStack itemStack = event.getCurrentItem();
             //检查是否有绑定诅咒

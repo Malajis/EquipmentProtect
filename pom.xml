@@ -6,7 +6,7 @@
 
   <groupId>me.malajis.blunderprevent.Main</groupId>
   <artifactId>BlunderPrevent</artifactId>
-  <version>1.3</version>
+  <version>1.4</version>
   <packaging>jar</packaging>
 
   <name>BlunderPrevent</name>

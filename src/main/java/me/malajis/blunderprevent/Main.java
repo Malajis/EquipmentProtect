@@ -14,7 +14,7 @@ public final class Main extends JavaPlugin {
         //启动文本
         System.out.println(yellow+"BlunderPrevent 已经成功加载至服务器"+reset);
         //注册监听事件类
-        //Bukkit.getPluginManager().registerEvents(new DropListener(),this);
+        Bukkit.getPluginManager().registerEvents(new DropListener(),this);
         Bukkit.getPluginManager().registerEvents(new BreakListener(),this);
         Bukkit.getPluginManager().registerEvents(new ArmorListener(),this);
         //注册命令类
