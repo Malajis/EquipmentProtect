@@ -1,4 +1,4 @@
-package me.malajis.armorprotect;
+package me.malajis.equipmentprotect;
 
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;

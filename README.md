@@ -1,8 +1,8 @@
-# ArmorProtect-护甲护卫
+# EquipmentProtect-装备护卫
 
 #### 使用方法
 1. 将插件丢入plugins文件夹内
-2. 启动服务器，生成配置文件plugins/ArmorProtect/config.yml
+2. 启动服务器，生成配置文件plugins/EquipmentProtect/config.yml
 3. 在配置文件config.yml进行本土化配置
 
 #### 功能说明

@@ -1,9 +1,9 @@
-name: ArmorProtect
+name: EquipmentProtect
 version: '${project.version}'
-main: me.malajis.armorprotect.Main
+main: me.malajis.equipmentprotect.Main
 api-version: '1.13'
 author: Malajis
 commands:
-  bpreload:
-    description: "ArmorProtect重载命令"
-    permission: armorprotect.bpreload
+  epreload:
+    description: "EquipmentProtect重载命令"
+    permission: equipmentprotect.epreload

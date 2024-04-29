@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/ArmorProtect.iml" filepath="$PROJECT_DIR$/ArmorProtect.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EquipmentProtect.iml" filepath="$PROJECT_DIR$/EquipmentProtect.iml" />
     </modules>
   </component>
 </project>

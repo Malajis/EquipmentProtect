@@ -5,7 +5,7 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>me.malajis.armorprotect.Main</groupId>
-  <artifactId>ArmorProtect</artifactId>
+  <artifactId>EquipmentProtect</artifactId>
   <version>1.4</version>
   <packaging>jar</packaging>
 
