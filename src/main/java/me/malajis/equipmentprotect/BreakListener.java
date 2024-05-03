@@ -27,6 +27,7 @@ public class BreakListener implements Listener {
             //给予负面效果
             p.addPotionEffect(new PotionEffect(PotionEffectType.BLINDNESS, 150, 1));
             p.addPotionEffect(new PotionEffect(PotionEffectType.SLOW, 150, 255));
+            p.addPotionEffect(new PotionEffect(PotionEffectType.SLOW_DIGGING, 150,255));
         }
     }
 }
