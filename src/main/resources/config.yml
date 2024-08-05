@@ -1,5 +1,12 @@
-#装备耐久值比例小于多少时会触发保护
-Durability: 0.05
+Config:
+  #是否启动附魔装备误丢出检测[true/false]
+  DropListener: true
+  #是否启用装备损坏检测[true/false]
+  BreakListener: true
+  #装备耐久值比例小于多少时会触发保护
+  Durability: 0.05
+  #是否启用绑定诅咒检测[true/false]
+  ArmorListener: true
 Message:
   #重载时的输出
   reload: "&aEquipmentProtect 重载完成"

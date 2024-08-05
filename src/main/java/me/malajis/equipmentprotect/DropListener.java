@@ -25,19 +25,21 @@ public class DropListener implements Listener {
 
     //玩家丢弃物品时触发事件
     @EventHandler
-    public void onDrop(PlayerDropItemEvent event){
-        //获取触发者
-        Player p = event.getPlayer();
-        //打开了背包则结束
-        if(isopen){
-            return;
-        }
-        //检测丢出是否带有附魔
-        ItemMeta itemMeta = event.getItemDrop().getItemStack().getItemMeta();
-        if(itemMeta!=null && itemMeta.hasEnchants()){
-            //取消事件并发送提示
-            event.setCancelled(true);
-            p.sendMessage(Objects.requireNonNull(Main.onEnable.getConfig().getString("Message.droptip")).replace("&","§"));
+    public void onDrop(PlayerDropItemEvent event) {
+        if (Main.onEnable.getConfig().getBoolean("Config.DropListener")) {
+            //获取触发者
+            Player p = event.getPlayer();
+            //打开了背包则结束
+            if (isopen) {
+                return;
+            }
+            //检测丢出是否带有附魔
+            ItemMeta itemMeta = event.getItemDrop().getItemStack().getItemMeta();
+            if (itemMeta != null && itemMeta.hasEnchants()) {
+                //取消事件并发送提示
+                event.setCancelled(true);
+                p.sendMessage(Objects.requireNonNull(Main.onEnable.getConfig().getString("Message.droptip")).replace("&", "§"));
+            }
         }
     }
 }

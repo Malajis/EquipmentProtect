@@ -12,25 +12,27 @@ import java.util.Objects;
 
 public class BreakListener implements Listener {
     @EventHandler
-    public void onBreak(PlayerItemDamageEvent event){
-        //获取触发者
-        Player p = event.getPlayer();
-        //获取将要处理的物品
-        ItemStack item = event.getItem();
-        //最大耐久值
-        double maxDurability = item.getType().getMaxDurability();
-        //受到本次攻击后的耐久值
-        double nowDurability = maxDurability - item.getDurability() - event.getDamage();
-        //检查是否带有附魔
-        if(item.getItemMeta()!=null && item.getItemMeta().hasEnchants()){
-            //检查耐久值是否小于设定的值
-            if(nowDurability/maxDurability < Main.onEnable.getConfig().getDouble("Durability")){
-                event.setCancelled(true);
-                p.sendMessage(Objects.requireNonNull(Main.onEnable.getConfig().getString("Message.breaktip")).replace("&","§"));
-                //给予负面效果
-                p.addPotionEffect(new PotionEffect(PotionEffectType.BLINDNESS, 150, 1));
-                p.addPotionEffect(new PotionEffect(PotionEffectType.SLOW, 150, 255));
-                p.addPotionEffect(new PotionEffect(PotionEffectType.SLOW_DIGGING, 150,255));
+    public void onBreak(PlayerItemDamageEvent event) {
+        if (Main.onEnable.getConfig().getBoolean("Config.BreakListener")) {
+            //获取触发者
+            Player p = event.getPlayer();
+            //获取将要处理的物品
+            ItemStack item = event.getItem();
+            //最大耐久值
+            double maxDurability = item.getType().getMaxDurability();
+            //受到本次攻击后的耐久值
+            double nowDurability = maxDurability - item.getDurability() - event.getDamage();
+            //检查是否带有附魔
+            if (item.getItemMeta() != null && item.getItemMeta().hasEnchants()) {
+                //检查耐久值是否小于设定的值
+                if (nowDurability / maxDurability < Main.onEnable.getConfig().getDouble("Durability")) {
+                    event.setCancelled(true);
+                    p.sendMessage(Objects.requireNonNull(Main.onEnable.getConfig().getString("Message.breaktip")).replace("&", "§"));
+                    //给予负面效果
+                    p.addPotionEffect(new PotionEffect(PotionEffectType.BLINDNESS, 150, 1));
+                    p.addPotionEffect(new PotionEffect(PotionEffectType.SLOW, 150, 255));
+                    p.addPotionEffect(new PotionEffect(PotionEffectType.SLOW_DIGGING, 150, 255));
+                }
             }
         }
     }
