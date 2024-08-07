@@ -2,7 +2,6 @@ package me.malajis.equipmentprotect;
 
 import org.bukkit.Bukkit;
 import org.bukkit.plugin.java.JavaPlugin;
-import sun.security.krb5.Config;
 
 import java.util.Objects;
 
