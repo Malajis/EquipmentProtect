@@ -9,4 +9,4 @@
 2. 防止装备上带有消失诅咒的装备
 3. 防止Q误丢出带有附魔的装备
 #### 插件介绍帖
-https://www.minebbs.com/resources/equipmentprotect.8018/
+https://klpbbs.com/thread-149691-1-1.html
