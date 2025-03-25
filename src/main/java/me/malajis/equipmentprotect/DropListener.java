@@ -8,19 +8,29 @@ import org.bukkit.event.inventory.InventoryCloseEvent;
 import org.bukkit.event.player.PlayerDropItemEvent;
 import org.bukkit.inventory.meta.ItemMeta;
 
+import java.util.HashMap;
+import java.util.Map;
 import java.util.Objects;
+import java.util.UUID;
 
 public class DropListener implements Listener {
-    boolean isopen;
+    private final Map<UUID, Boolean> IS_OPEN_MAP = new HashMap<>();
+
     @EventHandler
     public void onInventoryClick(InventoryClickEvent event) {
+        if (event.isCancelled()) {
+            return;
+        }
+        if (!(event.getWhoClicked() instanceof Player)) {
+            return;
+        }
         //背包中进行操作时返回true
-        isopen = true;
+        IS_OPEN_MAP.put(event.getWhoClicked().getUniqueId(), true);
     }
+
     @EventHandler
-    public void onCloseInventory(InventoryCloseEvent event){
-        //关闭背包后返回false
-        isopen = false;
+    public void onCloseInventory(InventoryCloseEvent event) {
+        IS_OPEN_MAP.remove(event.getPlayer().getUniqueId());
     }
 
     //玩家丢弃物品时触发事件
@@ -30,7 +40,7 @@ public class DropListener implements Listener {
             //获取触发者
             Player p = event.getPlayer();
             //打开了背包则结束
-            if (isopen) {
+            if (IS_OPEN_MAP.getOrDefault(p.getUniqueId(), false)) {
                 return;
             }
             //检测丢出是否带有附魔
