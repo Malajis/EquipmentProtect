@@ -1,5 +1,6 @@
 package me.malajis.equipmentprotect;
 
+import org.bukkit.Sound;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
@@ -49,6 +50,7 @@ public class DropListener implements Listener {
                 //取消事件并发送提示
                 event.setCancelled(true);
                 p.sendMessage(Objects.requireNonNull(Main.onEnable.getConfig().getString("Message.droptip")).replace("&", "§"));
+                p.playSound(p.getLocation(), Sound.ENTITY_VILLAGER_NO, 1, 1);
             }
         }
     }

@@ -1,5 +1,7 @@
 package me.malajis.equipmentprotect;
 
+import org.bukkit.Sound;
+import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.inventory.ClickType;
@@ -25,7 +27,9 @@ public class ArmorListener implements Listener {
                 //将绑定诅咒删除
                 removeBindingCurse(itemStack);
                 //发送提示给玩家
-                event.getWhoClicked().sendMessage(Objects.requireNonNull(Main.onEnable.getConfig().getString("Message.removetip")).replace("&","§"));
+                Player p = (Player) event.getWhoClicked();
+                p.sendMessage(Objects.requireNonNull(Main.onEnable.getConfig().getString("Message.removetip")).replace("&", "§"));
+                p.playSound(p.getLocation(), Sound.ENTITY_VILLAGER_YES, 1, 1);
             }
         }
     }
@@ -39,7 +43,9 @@ public class ArmorListener implements Listener {
                 //将绑定诅咒删除
                 removeBindingCurse(itemStack);
                 //发送提示给玩家
-                event.getPlayer().sendMessage(Objects.requireNonNull(Main.onEnable.getConfig().getString("Message.removetip")).replace("&", "§"));
+                Player p = event.getPlayer();
+                p.sendMessage(Objects.requireNonNull(Main.onEnable.getConfig().getString("Message.removetip")).replace("&", "§"));
+                p.playSound(p.getLocation(), Sound.ENTITY_VILLAGER_YES, 1, 1);
             }
         }
     }
