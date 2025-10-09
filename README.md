@@ -19,7 +19,7 @@
 
 ## 插件介绍帖
 如需了解更多详情或寻求帮助，请访问插件介绍帖：
-[EquipmentProtect 插件介绍](https://klpbbs.com/thread-149691-1-1.html)
+[EquipmentProtect 插件介绍](https://www.minebbs.com/resources/equipmentprotect.8018/)
 
 ## 开发者信息
 - **作者**: malajis
