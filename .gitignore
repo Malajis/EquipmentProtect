@@ -1,0 +1,2 @@
+.idea/
+echo VancraftRules.iml >> .gitignore.iml
